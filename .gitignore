@@ -1,0 +1,33 @@
+Here’s a practical .gitignore example for a Vite project. It covers common files and folders you don’t want in your repository, including build outputs, dependencies, and environment files.
+Gitignore# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Local environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Optional cache
+.cache/
+vite.config.ts.timestamp*
+
+💡 Tip:
+If you’re using TypeScript, you might also want to ignore *.tsbuildinfo.
+If you’re deploying to services like Vercel or Netlify, their config files should usually be tracked, but local .vercel or .netlify folders can be ignored.
+Do you want me to also give you a minimal .gitignore just for Vite without extra clutter? That could make it cleaner for small projects.
